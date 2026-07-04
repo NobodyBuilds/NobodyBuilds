@@ -1,11 +1,9 @@
 <div align="center">
 
 # 👾 NobodyBuilds
-### Cuda physics Simulation Engineer
+### raw CUDA, no engines
 
 
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=C%2B%2B+%2B+CUDA+Simulation+Engineer;Real-Time+GPU+Physics+Simulation;SPH+%7C+N-Body+%7C+Physics+From+Scratch;Why+leave+performance+when+you+can+always+optimize%3F;It+doesn%27t+work%3F+Skill+issue.;New+project+dropped!+...wait+how+do+I+code+again%3F)
 
 
 
@@ -16,11 +14,10 @@
 
 ---
 
-## 💫 About Me
+##  About Me
 
-I build real-time physics simulations from the ground up. No engines. No abstractions hiding the math.
+I like to build things — physics, AI, whatever sparks curiosity.
 
-Obsessed with how nature actually works — and making silicon replicate it correctly. Governing equations first, performance second, always. CUDA/C++ is the tool. Correctness is the non-negotiable.
 
 ---
 
@@ -43,21 +40,20 @@ Obsessed with how nature actually works — and making silicon replicate it corr
 
 ---
 
-## 🔍 Check It Out
+##  Check It Out
 
-### [⚡ 3D SPH Fluid Simulation](https://github.com/NobodyBuilds/fluid_sim)
+### [3D SPH Fluid Simulation](https://github.com/NobodyBuilds/fluid_sim)
 > Real-time GPU fluid sim — 100k+ particles, CUDA, built from scratch
 
-### [2d smoke simulator](https://github.com/NobodyBuilds/smoke_simulation)
-> real time gpu based smoke simulation,built from scratch
 
 
 
+ 
 *More to come...*
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
