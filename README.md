@@ -38,20 +38,7 @@ I like to build things — physics, AI, whatever sparks curiosity.
 
 
 
----
 
-##  Check It Out
-
-### [3D SPH Fluid Simulation](https://github.com/NobodyBuilds/fluid_sim)
-> Real-time GPU fluid sim — 100k+ particles, CUDA, built from scratch
-
-
-
-
- 
-*More to come...*
-
----
 
 ## GitHub Stats
 
