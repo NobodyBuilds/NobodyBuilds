@@ -42,11 +42,11 @@ I like to build things — physics, AI, whatever sparks curiosity.
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=NobodyBuilds&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
+![](./stats/github-stats.svg)
 
-![](https://nirzak-streak-stats.vercel.app/?user=NobodyBuilds&theme=dark&hide_border=false)
+![](./stats/streak.svg)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=NobodyBuilds&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+![](./stats/top-langs.svg)
 
 </div>
 
